@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07111d">
-<title>DANNA OS — V0.2</title>
+<title>AMBAR OS — V0.2</title>
 <style>
 :root{--bg:#07111d;--panel:rgba(12,29,47,.78);--line:rgba(91,190,231,.22);--cyan:#65dcff;--blue:#398cff;--muted:#8da9bd;--white:#eaf7ff;--green:#68e0b0}
 *{box-sizing:border-box}
